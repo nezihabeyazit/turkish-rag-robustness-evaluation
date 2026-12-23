@@ -129,13 +129,3 @@ The findings suggest several considerations for AI-powered products:
 This repository documents the academic research methodology, reported experimental findings and AI product implications.
 
 The original implementation, raw evaluation outputs and complete experimental datasets are not currently included. The repository is therefore a research case study rather than a fully reproducible implementation.
-
-## Author
-
-**[Neziha Beyazıt](https://github.com/nezihabeyazit)**
-
-Computer Engineering
-
-Izmir Katip Celebi University
-
-Academic Research Project — May 2026
