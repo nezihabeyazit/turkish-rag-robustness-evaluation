@@ -11,7 +11,7 @@
 This academic research project investigates the reliability of Turkish Retrieval-Augmented Generation (RAG) systems when exposed to conflicting and misleading information.
 
 The study evaluates retrieval performance, hallucination rates, inter-model agreement and the impact of reranking on AI-generated responses.
-
+[Read the Full Research Report (PDF)](research_report.pdf)
 ## Project Highlights
 
 - 100 real-adversarial document pairs
